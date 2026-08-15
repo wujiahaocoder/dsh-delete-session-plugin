@@ -105,6 +105,13 @@ dsh-delete-session-plugin/
         └── dsh-client-ui-workspace/lib/client.js
 ```
 
+## 版本与 PR 流程
+
+- 版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)，变更记录见 `CHANGELOG.md`。
+- 每个发布版本打一个 `vX.Y.Z` tag，并在 GitHub Releases 中发布。
+- 新改动合入流程：`develop` → PR → 合并到 `main` → 打 tag。
+- 上游源码级贡献见 https://github.com/deepseek-ai/deepseek-harness （本仓库是该功能的编译产物补丁版）。
+
 ## 免责声明
 
 本插件通过替换上游编译产物实现，属于对第三方软件（DeepSeek Harness）的非官方补丁。上游升级后本补丁会失效，需针对新版本重新制作。使用前请自行备份。
