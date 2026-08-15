@@ -1,0 +1,4 @@
+node_modules/
+.tmp-test/
+*.log
+.dsh-delete-session-backup/

@@ -1,0 +1,28 @@
+{
+  "name": "dsh-delete-session-plugin",
+  "version": "0.1.0",
+  "description": "Adds a 'Delete session' item to the sidebar three-dot menu of DeepSeek Harness (dsh), permanently deleting a conversation.",
+  "license": "MIT",
+  "bin": {
+    "dsh-delete-session": "install.js"
+  },
+  "scripts": {
+    "install": "node install.js",
+    "check": "node install.js --check",
+    "revert": "node install.js --revert"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "session",
+    "delete",
+    "sidebar"
+  ],
+  "files": [
+    "install.js",
+    "patched/**",
+    "README.md",
+    "LICENSE"
+  ]
+}
